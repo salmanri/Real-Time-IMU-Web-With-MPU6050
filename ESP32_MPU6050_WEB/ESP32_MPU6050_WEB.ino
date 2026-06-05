@@ -1,9 +1,3 @@
-/*
-  Disesuaikan untuk Flask Python + WebSocket
-  Berdasarkan kode asli: Rui Santos & Sara Santos - Random Nerd Tutorials
-  Perubahan: HTTPClient diganti ArduinoWebsockets
-*/
-
 #include <Arduino.h>
 #include <WiFi.h>
 #include <ArduinoWebsockets.h>
@@ -14,12 +8,11 @@
 using namespace websockets;
 
 // ── WiFi credentials ───────────────────────────────────────
-const char* ssid     = "dewa24";   // ganti nama WiFi
-const char* password = "siuuuuuu";   // ganti password WiFi
+const char* ssid     = "YOUR_WIFI_SSID";  
+const char* password = "YOUR_WIFI_PASSWORD";   
 
 // ── Alamat WebSocket Flask ─────────────────────────────────
-// Ganti x.x dengan IP laptop kamu (cek pakai ipconfig)
-const char* wsServer = "ws://10.167.101.92:5000/ws-esp32";
+const char* wsServer = "wss://YOUR_RENDER_URL/ws-esp32";
 
 // ── WebSocket client ───────────────────────────────────────
 WebsocketsClient wsClient;
